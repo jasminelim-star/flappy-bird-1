@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "Flap Happy",
+  "short_name": "Flap Happy",
+  "description": "Tap to keep a red cardinal flying through the pipes. Grab coins, shields and magnets, and beat your best score.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#36aaec",
+  "theme_color": "#36aaec",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/title-narrow.webp", "sizes": "780x1688", "type": "image/webp", "form_factor": "narrow", "label": "Start screen with the red cardinal and the Play button" },
+    { "src": "screenshots/play-narrow.webp", "sizes": "780x1688", "type": "image/webp", "form_factor": "narrow", "label": "Flying between green pipes and collecting coins" },
+    { "src": "screenshots/play-wide.webp", "sizes": "1280x800", "type": "image/webp", "form_factor": "wide", "label": "Flap Happy on a computer" }
+  ]
+}

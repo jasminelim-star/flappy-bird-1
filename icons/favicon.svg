@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<clipPath id="bodyc"><ellipse rx="25" ry="21"/></clipPath>
+<clipPath id="wingc"><path d="M6 -3C-2 -15 -24 -14 -27 -1C-22 9 -2 10 6 -3Z"/></clipPath>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#36aaec"/><stop offset="1" stop-color="#c4f1ff"/></linearGradient></defs>
+<rect width="512" height="512" rx="120" fill="url(#sky)"/>
+<g transform="translate(262 292) rotate(-12) scale(5.6)">
+<g stroke="#2a2438" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M-17 -7Q-33 -17 -43 -12Q-36 -5 -40 1Q-31 2 -35 10Q-25 11 -16 6Z" fill="#c4222e" stroke-width="3.5"/>
+  <path d="M-9 -14Q-14 -31 -25 -41Q-3 -40 10 -16Z" fill="#d42c36" stroke-width="3.5"/>
+  <path d="M-1 -17Q-1 -29 -7 -37Q9 -33 13 -15Z" fill="#ef4a4c" stroke-width="3.5"/>
+  <ellipse rx="25" ry="21" fill="#b71e2a" stroke="none"/>
+  <g clip-path="url(#bodyc)" stroke="none">
+    <ellipse cx="4" cy="-4" rx="25" ry="21" fill="#ea3a40"/>
+    <path fill-rule="evenodd" fill="#ff7d6c" d="M25 0A25 21 0 1 0 -25 0A25 21 0 1 0 25 0ZM21 5A25 21 0 1 0 -29 5A25 21 0 1 0 21 5Z"/>
+    <path d="M8 -10Q19 -15 27 -6L27 10Q18 13 11 6Q5 -2 8 -10Z" fill="#2a2438"/>
+  </g>
+  <ellipse rx="25" ry="21" fill="none" stroke-width="3.5"/>
+  <ellipse cx="13" cy="-8" rx="7.5" ry="8.5" fill="#fff" stroke-width="3"/>
+  <circle cx="15.5" cy="-7" r="3.9" fill="#2a2438" stroke="none"/>
+  <circle cx="17" cy="-9.2" r="1.5" fill="#fff" stroke="none"/>
+  <path d="M22 3Q31 3 37 5Q30 11.5 22 9.5Z" fill="#ef7d12" stroke-width="3"/>
+  <path d="M22 -5Q33 -6.5 40 2.5Q31 4 22 3.5Z" fill="#ffa12e" stroke-width="3"/>
+  <g transform="translate(-3 0) rotate(40)">
+    <path d="M6 -3C-2 -15 -24 -14 -27 -1C-22 9 -2 10 6 -3Z" fill="#e0373e" stroke="none"/>
+    <path d="M6 1C-2 -11 -24 -10 -27 3C-22 13 -2 14 6 1Z" fill="#bd2330" stroke="none" clip-path="url(#wingc)"/>
+    <path d="M6 -3C-2 -15 -24 -14 -27 -1C-22 9 -2 10 6 -3Z" fill="none" stroke-width="3"/>
+    <path d="M-17 1L-12 6M-9 0L-4 5.5" fill="none" stroke-width="2"/>
+  </g>
+</g></g>
+</svg>
